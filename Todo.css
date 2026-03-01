@@ -1,0 +1,141 @@
+/* Gradient background */
+main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card */
+.todo-card {
+  width: 380px;
+  background: linear-gradient(180deg, #ffffff, #f3f4ff);
+  padding: 22px 24px 26px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative circle */
+.todo-card::before {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, #a78bfa, #6366f1);
+  top: -40px;
+  right: -40px;
+  border-radius: 50%;
+  opacity: 0.25;
+}
+
+/* Header */
+.todo-card h2 {
+  text-align: center;
+  margin-bottom: 16px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #6366f1, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Input row */
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 2px solid #e0e7ff;
+  outline: none;
+  font-size: 14px;
+}
+
+.todo-input input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+.todo-input button {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.todo-input button:hover {
+  transform: translateY(-1px) scale(1.03);
+  box-shadow: 0 8px 16px rgba(34, 197, 94, 0.4);
+}
+
+/* List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 8px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  background: linear-gradient(135deg, #eef2ff, #faf5ff);
+  transition: 0.2s;
+}
+
+li:hover {
+  transform: translateX(3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Task text */
+li label {
+  flex: 1;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+/* Checkbox */
+li input[type="checkbox"] {
+  accent-color: #6366f1;
+  cursor: pointer;
+}
+
+/* Icons */
+.delbut {
+  color: #ef4444;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.editbut {
+  color: #6366f1;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delbut:hover {
+  transform: scale(1.2) rotate(6deg);
+  color: #b91c1c;
+}
+
+.editbut:hover {
+  transform: scale(1.2) rotate(-6deg);
+  color: #4338ca;
+}
